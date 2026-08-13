@@ -1,0 +1,9 @@
+node_modules/
+.pnpm-store/
+/pnpm-lock.yaml
+dist/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
