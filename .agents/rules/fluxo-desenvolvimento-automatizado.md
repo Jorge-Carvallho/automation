@@ -76,28 +76,35 @@ Sem autorização, o agente só diagnostica.
 
 ```markdown
 ## O que aconteceu
+
 O envio parou. O commit NÃO foi criado.
 
 ## Em linguagem simples
+
 ... (o que deu errado, como se explicasse para quem não programa)
 
 ## Onde
+
 - arquivo: ...
 - linha: ... (se a ferramenta mostrou)
 - trecho: ... (se der para citar)
 
 ## O que a ferramenta disse
+
 - regra/erro: ...
 - mensagem original: ...
 
 ## Possíveis causas
+
 - ...
 - ... (só o que fizer sentido neste caso; se não tiver certeza, diga isso)
 
 ## O que NÃO foi feito
+
 Não alterei o código.
 
 ## Próximo passo
+
 Se quiser que eu corrija, diga "pode corrigir".
 ```
 
@@ -111,9 +118,11 @@ Depois da correção autorizada:
 3. Se surgir outro erro, interromper de novo e informar.
 
 Correção automática **permitida**:
+
 - autofix já executado por lint-staged / ESLint `--fix` / Prettier `--write`, conforme a configuração existente do repositório
 
 Correção automática **proibida** sem autorização:
+
 - alterar lógica
 - refatorar código
 - corrigir typecheck
@@ -193,8 +202,7 @@ https://github.com/<org>/<repo>/tree/<branch-url-encoded>
 Abrir Pull Request (titulo padrao ja preenchido):
 https://github.com/<org>/<repo>/compare/main...<branch-url-encoded>?expand=1&title=<titulo-encoded>
 
-Montar a partir de `infra/config/jira.json` (`baseUrl`), remote `origin` e branch atual. Título do compare: `montarTituloPrSugerido` (ex.: `DCI-9 TesteRegrasCursor`).
-8. Informar o check `Validar commits e PR` e o que falta no DoD. Os links deste resumo são **os mesmos 3 do passo 7**, no mesmo formato clicável. Não inventar outro bloco de links.
+Montar a partir de `infra/config/jira.json` (`baseUrl`), remote `origin` e branch atual. Título do compare: `montarTituloPrSugerido` (ex.: `DCI-9 TesteRegrasCursor`). 8. Informar o check `Validar commits e PR` e o que falta no DoD. Os links deste resumo são **os mesmos 3 do passo 7**, no mesmo formato clicável. Não inventar outro bloco de links.
 
 ```markdown
 ## Tarefa finalizada
@@ -206,9 +214,11 @@ Montar a partir de `infra/config/jira.json` (`baseUrl`), remote `origin` e branc
 - Check `Validar commits e PR`: aguardando.
 
 ### O que foi feito
+
 ...
 
 ### O que mudou na prática
+
 ...
 
 Issue no Jira:
