@@ -4,7 +4,7 @@
   //   false = mostra tudo
   // Depois: Ctrl+Shift+P → Developer: Reload Window
   "files.exclude": {
-    "{**/.cursor,**/.devcontainer,**/.github,**/.husky,**/.gitignore,**/infra,**/.pnpm-store,**/teste-commit,package.json,pnpm-lock.yaml,eslint.config.js,devcontainer-integration.infra.code-workspace}": false,
+    "{**/.cursor,**/.devcontainer,**/.github,**/.husky,**/.gitignore,**/infra,**/.pnpm-store,**/teste-commit,package.json,pnpm-lock.yaml,eslint.config.js,devcontainer-integration.infra.code-workspace}": true,
     "**/node_modules": true
   },
   "search.exclude": {
